@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title description">
+  <title id="title">Obsessive Security — Terminal Skull</title>
+  <desc id="description">An orange dopamine skeleton with a shield-shaped ring surrounding an ivory skull with a terminal prompt for eyes.</desc>
+  <rect id="background" width="1254" height="1254" fill="#050405"/>
+  <g id="dopamine" fill="#ff6500">
+    <g fill="none" stroke="#ff6500" stroke-width="41" stroke-linecap="round">
+      <path id="ring" d="M301.5 482 Q301.5 454 328 447 Q425 424 515 381 Q538 369 562 381 Q656 425 734 444 Q759 450 759 474 V730 Q759 743 750 752 C705 800 590 831 532 908 C477 840 361 807 312 759 Q301.5 748 301.5 732 Z"/>
+      <path id="branches" d="M173.5 340.5 L306 455 M173.5 823 L304 728 M746 453 L830 374 Q850 356 871 375 L935 432 Q957 451 978 431 L1081 340"/>
+    </g>
+    <g id="terminals">
+      <rect x="118" y="285" width="111" height="111" rx="31"/>
+      <rect x="118" y="767" width="111" height="111" rx="31"/>
+      <rect x="1026" y="285" width="111" height="111" rx="31"/>
+    </g>
+  </g>
+  <g id="terminal-skull">
+    <path id="cranium" fill="#faf0e2" d="M447 705 C414 705 389 679 389 646 V572 A83 83 0 0 1 472 489 H587 A83 83 0 0 1 670 572 V646 C670 680 647 705 616 705 V744 Q616 754 606 754 H567 Q557 754 557 744 V706 H506 V744 Q506 754 496 754 H457 Q447 754 447 744 Z"/>
+    <path id="prompt" d="M464 560 L501 597 L464 634 M553 634 H606" fill="none" stroke="#050405" stroke-linecap="round" stroke-linejoin="round" stroke-width="33"/>
+  </g>
+</svg>
